@@ -142,3 +142,6 @@ vite.config.ts.timestamp-*
 
 # Claude Code
 **/.claude/settings.local.json
+
+# Screenshots
+/screenshots/*.png
